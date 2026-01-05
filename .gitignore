@@ -1,0 +1,6 @@
+venv/
+_pycache_/
+*.pyc
+yolov8n.pt
+.DS_Store 
+
